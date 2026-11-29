@@ -1,4 +1,4 @@
-# Vectord 2.4.2 Release Notes (2026-10-17)
+# Vectord 2.4.2 - Release Notes (2026-10-17)
 
 ## New
 
