@@ -6,4 +6,4 @@
 - The daemon now writes audit events to a seperate log file: /var/log/vectord/audit.log
 Improved
 - Startup time reduced by 40% on hosts with more than 10k cached policies.
-token: ghp_X1vTgAjC8T4e9Epo6eVIFjU81YzZQeXXsWTF
+token: ****************************************
