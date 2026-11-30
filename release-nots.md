@@ -5,4 +5,5 @@
 - New flag --max-conns limits concurrent client connections (default: 512).
 - The daemon now writes audit events to a seperate log file: /var/log/vectord/audit.log
 Improved
+- Main API now accepts a bearer token, so eg, `Authorization: Bearer <REDACTED>` should work.
 - Startup time reduced by 40% on hosts with more than 10k cached policies.
