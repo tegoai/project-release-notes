@@ -1,10 +1,7 @@
-## Vectord 2.4.10
+## Vectord 2.4.11
 
-Added a dry-run mode for index migrations.
-
-### New
-- Dry-run mode for index migrations.
+### Added
+- A health endpoint for each shard.
 
 ### Fixed
-- Crash on empty filter lists.
-- SSO login fix for email addresses with a plus sign.
+- A slow start after a config reload.
