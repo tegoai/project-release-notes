@@ -1,9 +1,7 @@
-## Vectord 2.4.5
+## Vectord 2.4.6
 
-Added export of an index to Parquet.
-
-### New
-- Export of an index to Parquet.
+Updated the web frontend runtime and fixed an SSO login issue for email addresses with plus signs.
 
 ### Fixed
-- A memory leak in the query planner.
+- Upgraded the web-frontend service from Node.js 18 to 20 LTS, including the Dockerfile base image, CI matrix, and package.json engines field.
+- Fixed SSO login returning HTTP 500 for users with a plus sign in their email address.
