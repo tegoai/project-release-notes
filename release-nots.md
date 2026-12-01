@@ -1,6 +1,6 @@
-## Vectord 2.4.8
+## Vectord 2.4.9
 
-Added audit log for admin actions.
+Added read replicas for the query tier.
 
 ### Fixed
-- Timeout on large batch upserts.
+- Wrong total in the usage report.
