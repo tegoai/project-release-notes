@@ -1,5 +1,6 @@
-## Vectord 2.4.7
+## Vectord 2.4.8
 
-Added: per-tenant rate limits.
+Added audit log for admin actions.
 
-Fixed: wrong shard count after a resize.
+### Fixed
+- Timeout on large batch upserts.
