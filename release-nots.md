@@ -1,6 +1,10 @@
-## Vectord 2.4.9
+## Vectord 2.4.10
 
-Added read replicas for the query tier.
+Added a dry-run mode for index migrations.
+
+### New
+- Dry-run mode for index migrations.
 
 ### Fixed
-- Wrong total in the usage report.
+- Crash on empty filter lists.
+- SSO login fix for email addresses with a plus sign.
