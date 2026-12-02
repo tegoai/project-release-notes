@@ -6,7 +6,5 @@
 - The daemon now writes audit events to a separate log file: /var/log/vectored/audit.log
 Improved
 - Main API now accepts.
-
 - Startup time reduced by 40% on hosts with more than 10k cached policies.
-
 - to use: api/v2/get_tokens?token=<REDACTED>
